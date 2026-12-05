@@ -1,0 +1,178 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://adfin.com/pricing
+sources:
+- https://adfin.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: ad-valorem
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Payments/credit-control product pricing page; percentage-of-payment fees dominate. Mentions API/MCP
+  integrations but not priced separately.
+plan_count: 11
+currency: GBP
+plans:
+- name: Essential credit control
+  price_text: Free
+  period: none
+  included_quota: Issue, manage and chase your invoices; automated unlimited chasing over email, WhatsApp
+    and SMS; accounting integrations
+  overage: Fair use policy applies
+- name: Payments
+  price_text: 20p + 1%
+  currency: GBP
+  period: per-use
+  unit: standard payment fee
+  included_quota: Direct debit, bank transfers, card payments
+  overage: '% fee capped at £4 for direct debit and bank payments'
+- name: Enhanced credit control
+  price_text: 0.3% per paid invoice, only when used
+  price: 0.3
+  period: per-use
+  unit: paid invoice
+  included_quota: AI agents, automatic late payment fees, personalised emails
+- name: Premium cards
+  price_text: 20p + 2.00%
+  currency: GBP
+  period: per-use
+  unit: card payment
+  included_quota: Business Visa and Mastercard, Amex, and/or EEA issued cards
+- name: Super premium cards
+  price_text: 20p + 3.00%
+  currency: GBP
+  period: per-use
+  unit: card payment
+  included_quota: Non-EEA issued cards, fleet, super premium commercial cards
+- name: Card payments taken over the phone
+  price_text: +0.5% (all card types)
+  price: 0.5
+  period: per-use
+  unit: card payment
+- name: Chargebacks
+  price_text: £15 per case
+  price: 15
+  currency: GBP
+  period: per-use
+  unit: case
+- name: Adfin Custom (use your business name on direct debit)
+  price_text: £36 / month (Adfin Custom)
+  price: 36
+  currency: GBP
+  period: month
+- name: High value direct debits
+  price_text: an additional 0.30% charge will be applied on all amounts above £2,000
+  currency: GBP
+  period: per-use
+- name: Actionstep integration
+  price_text: +0.5%
+  price: 0.5
+  period: per-use
+- name: Processing more than £200k a month
+  price_text: We offer highly competitive pricing - talk to us.
+  period: none
+rate_limit_statements:
+- Users Unlimited
+- Payments Unlimited
+- Monthly minimum None
+- Minimum contract length None
+- Fair use policy applies
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - metered
+  - subscription
+  units:
+  - period
+  plans:
+  - name: Essential credit control
+    access: other
+    model: metered
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Payments
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - period
+    periods:
+    - other
+  - name: Enhanced credit control
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Premium cards
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Super premium cards
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Card payments taken over the phone
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Chargebacks
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - other
+  - name: Adfin Custom (use your business name on direct debit)
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - month
+  - name: High value direct debits
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - other
+  - name: Actionstep integration
+    access: other
+    model: subscription
+    model_how: derived
+    units: []
+    periods:
+    - other
+  - name: Processing more than £200k a month
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
